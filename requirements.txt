@@ -2,7 +2,7 @@ annotated-doc==0.0.4
 annotated-types==0.8.0
 anyio==4.14.0
 click==8.4.1
-cmake==4.3.4
+cmake==4.5.1
 colorama==0.4.6
 docblock==0.1.8
 fastapi==0.138.0
